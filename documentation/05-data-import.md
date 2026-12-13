@@ -301,13 +301,13 @@
 
 У таблиці data_sources створюється запис:
 
-| Поле                 | Приклад значення                  |
-|                      |                                   |
-| name                 | StatsBomb Open Data               |
-| url                  | https://github.com/hudl/open-data |
-| data_format          | JSON                              |
-| license_name         | Умови використання StatsBomb      |
-| attribution_required | TRUE                              |
+| Поле | Приклад значення |
+|---|---|
+| name | StatsBomb Open Data |
+| url | https://github.com/hudl/open-data |
+| data_format | JSON |
+| license_name | Умови використання StatsBomb |
+| attribution_required | TRUE |
 
 ### Крок 2. Завантаження змагань та сезонів
 
@@ -367,7 +367,7 @@
 
 ## 10. Схема послідовності імпорту
 
-
+```mermaid
 flowchart TD
     A["Вибір джерела"] --> B["Створення ImportJob"]
     B --> C["Завантаження файлів"]
@@ -385,7 +385,7 @@ flowchart TD
     L --> M{"Є необроблені записи?"}
     M -->|Так| E
     M -->|Ні| N["Завершення ImportJob"]
-
+```
 
 ## 11. Висновок
 
